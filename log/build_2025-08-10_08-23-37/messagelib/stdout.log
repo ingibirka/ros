@@ -1,0 +1,4 @@
+[ 16%] [32mBuilding CXX object CMakeFiles/test_app.dir/src/main.cpp.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/messagelib.dir/src/main.cpp.o[0m
+[ 50%] [32m[1mLinking CXX static library libmessagelib.a[0m
+[ 83%] Built target messagelib

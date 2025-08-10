@@ -1,0 +1,22 @@
+[ 60%] Built target messagelib
+[35m[1mConsolidate compiler generated dependencies of target test_app[0m
+[ 80%] [32mBuilding CXX object CMakeFiles/test_app.dir/src/main.cpp.o[0m
+[100%] [32m[1mLinking CXX executable test_app[0m
+[100%] Built target test_app
+-- Install configuration: ""
+-- Installing: /home/ingibirka/messagelib/install/messagelib/lib/messagelib/test_app
+-- Up-to-date: /home/ingibirka/messagelib/install/messagelib/share/ament_index/resource_index/package_run_dependencies/messagelib
+-- Up-to-date: /home/ingibirka/messagelib/install/messagelib/share/ament_index/resource_index/parent_prefix_path/messagelib
+-- Up-to-date: /home/ingibirka/messagelib/install/messagelib/share/messagelib/environment/ament_prefix_path.sh
+-- Up-to-date: /home/ingibirka/messagelib/install/messagelib/share/messagelib/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/ingibirka/messagelib/install/messagelib/share/messagelib/environment/path.sh
+-- Up-to-date: /home/ingibirka/messagelib/install/messagelib/share/messagelib/environment/path.dsv
+-- Up-to-date: /home/ingibirka/messagelib/install/messagelib/share/messagelib/local_setup.bash
+-- Up-to-date: /home/ingibirka/messagelib/install/messagelib/share/messagelib/local_setup.sh
+-- Up-to-date: /home/ingibirka/messagelib/install/messagelib/share/messagelib/local_setup.zsh
+-- Up-to-date: /home/ingibirka/messagelib/install/messagelib/share/messagelib/local_setup.dsv
+-- Installing: /home/ingibirka/messagelib/install/messagelib/share/messagelib/package.dsv
+-- Up-to-date: /home/ingibirka/messagelib/install/messagelib/share/ament_index/resource_index/packages/messagelib
+-- Up-to-date: /home/ingibirka/messagelib/install/messagelib/share/messagelib/cmake/messagelibConfig.cmake
+-- Up-to-date: /home/ingibirka/messagelib/install/messagelib/share/messagelib/cmake/messagelibConfig-version.cmake
+-- Up-to-date: /home/ingibirka/messagelib/install/messagelib/share/messagelib/package.xml

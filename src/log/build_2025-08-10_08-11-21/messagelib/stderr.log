@@ -1,0 +1,5 @@
+[01m[K/home/ingibirka/messagelib/src/messagelib/src/ImuMsg.cpp:[m[K In member function ‘[01m[Kvirtual bool ImuMsg::parse(std::vector<unsigned char>&)[m[K’:
+[01m[K/home/ingibirka/messagelib/src/messagelib/src/ImuMsg.cpp:32:72:[m[K [01;35m[Kwarning: [m[K‘[01m[K<<[m[K’ in boolean context, did you mean ‘[01m[K<[m[K’? [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wint-in-bool-context-Wint-in-bool-context]8;;[m[K]
+   32 | t received_checksum = [01;35m[K(static_cast<uint16_t>(checksum_high) << 8)[m[K || checksum_low;
+      |                       [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~[m[K
+

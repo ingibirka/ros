@@ -1,0 +1,37 @@
+-- Found ament_cmake: 2.0.7 (/opt/ros/iron/share/ament_cmake/cmake)
+-- Found ament_lint_auto: 0.14.4 (/opt/ros/iron/share/ament_lint_auto/cmake)
+-- Added test 'cppcheck' to perform static code analysis on C / C++ code
+-- Configured cppcheck include dirs: /home/ingibirka/messagelib/src/messagelib/include/messagelib;/home/ingibirka/messagelib/src/messagelib/include
+-- Configured cppcheck exclude dirs and/or files: 
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'uncrustify' to check C / C++ code style
+-- Configured uncrustify additional arguments: 
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/ingibirka/messagelib/build/messagelib
+[35m[1mConsolidate compiler generated dependencies of target messagelib[0m
+[ 16%] [32mBuilding CXX object CMakeFiles/test_app.dir/src/main.cpp.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/messagelib.dir/src/main.cpp.o[0m
+[01m[K/home/ingibirka/messagelib/src/messagelib/src/main.cpp:4:10:[m[K [01;31m[Kfatal error: [m[Kmessagelib/ImuMsg.h: No such file or directory
+    4 | #include [01;31m[K"messagelib/ImuMsg.h"[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/messagelib.dir/build.make:104: CMakeFiles/messagelib.dir/src/main.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/messagelib.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+[ 50%] [32m[1mLinking CXX executable test_app[0m
+/usr/bin/ld: CMakeFiles/test_app.dir/src/main.cpp.o: in function `main':
+main.cpp:(.text+0x20): undefined reference to `vtable for ImuMsg'
+/usr/bin/ld: main.cpp:(.text+0x24): undefined reference to `vtable for ImuMsg'
+/usr/bin/ld: main.cpp:(.text+0x134): undefined reference to `ImuMsg::pack(std::vector<unsigned char, std::allocator<unsigned char> >&)'
+/usr/bin/ld: main.cpp:(.text+0x25c): undefined reference to `vtable for ImuMsg'
+/usr/bin/ld: main.cpp:(.text+0x260): undefined reference to `vtable for ImuMsg'
+/usr/bin/ld: main.cpp:(.text+0x280): undefined reference to `ImuMsg::parse(std::vector<unsigned char, std::allocator<unsigned char> >&)'
+/usr/bin/ld: CMakeFiles/test_app.dir/src/main.cpp.o: in function `ImuMsg::~ImuMsg()':
+main.cpp:(.text._ZN6ImuMsgD2Ev[_ZN6ImuMsgD5Ev]+0xc): undefined reference to `vtable for ImuMsg'
+/usr/bin/ld: main.cpp:(.text._ZN6ImuMsgD2Ev[_ZN6ImuMsgD5Ev]+0x10): undefined reference to `vtable for ImuMsg'
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/test_app.dir/build.make:97: test_app] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/test_app.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

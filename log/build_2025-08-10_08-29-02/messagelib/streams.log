@@ -1,0 +1,30 @@
+[0.014s] Invoking command in '/home/ingibirka/messagelib/build/messagelib': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/iron /usr/bin/cmake --build /home/ingibirka/messagelib/build/messagelib -- -j4 -l4
+[0.071s] -- Found ament_cmake: 2.0.7 (/opt/ros/iron/share/ament_cmake/cmake)
+[0.227s] -- Found ament_lint_auto: 0.14.4 (/opt/ros/iron/share/ament_lint_auto/cmake)
+[0.280s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.280s] -- Configured cppcheck include dirs: /home/ingibirka/messagelib/src/messagelib/include
+[0.280s] -- Configured cppcheck exclude dirs and/or files: 
+[0.281s] -- Added test 'lint_cmake' to check CMake code style
+[0.281s] -- Added test 'uncrustify' to check C / C++ code style
+[0.282s] -- Configured uncrustify additional arguments: 
+[0.282s] -- Added test 'xmllint' to check XML markup files
+[0.284s] -- Configuring done
+[0.293s] -- Generating done
+[0.300s] -- Build files have been written to: /home/ingibirka/messagelib/build/messagelib
+[0.315s] [35m[1mConsolidate compiler generated dependencies of target messagelib[0m
+[0.327s] [ 40%] [32mBuilding CXX object CMakeFiles/messagelib.dir/src/ImuMsg.cpp.o[0m
+[0.327s] [ 40%] [32mBuilding CXX object CMakeFiles/messagelib.dir/src/utils.cpp.o[0m
+[0.359s] [01m[K/home/ingibirka/messagelib/src/messagelib/src/ImuMsg.cpp:1:10:[m[K [01;31m[Kfatal error: [m[KImuMsg.h: No such file or directory
+[0.359s]     1 | #include [01;31m[K"ImuMsg.h"[m[K
+[0.360s]       |          [01;31m[K^~~~~~~~~~[m[K
+[0.360s] compilation terminated.
+[0.360s] gmake[2]: *** [CMakeFiles/messagelib.dir/build.make:76: CMakeFiles/messagelib.dir/src/ImuMsg.cpp.o] Error 1
+[0.360s] gmake[2]: *** Waiting for unfinished jobs....
+[0.409s] [01m[K/home/ingibirka/messagelib/src/messagelib/src/utils.cpp:3:10:[m[K [01;31m[Kfatal error: [m[Kutils.h: No such file or directory
+[0.409s]     3 | #include [01;31m[K"utils.h"[m[K
+[0.409s]       |          [01;31m[K^~~~~~~~~[m[K
+[0.409s] compilation terminated.
+[0.411s] gmake[2]: *** [CMakeFiles/messagelib.dir/build.make:90: CMakeFiles/messagelib.dir/src/utils.cpp.o] Error 1
+[0.411s] gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/messagelib.dir/all] Error 2
+[0.411s] gmake: *** [Makefile:146: all] Error 2
+[0.415s] Invoked command in '/home/ingibirka/messagelib/build/messagelib' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/iron /usr/bin/cmake --build /home/ingibirka/messagelib/build/messagelib -- -j4 -l4

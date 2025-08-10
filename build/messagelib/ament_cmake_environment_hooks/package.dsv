@@ -1,0 +1,4 @@
+source;share/messagelib/local_setup.bash
+source;share/messagelib/local_setup.dsv
+source;share/messagelib/local_setup.sh
+source;share/messagelib/local_setup.zsh

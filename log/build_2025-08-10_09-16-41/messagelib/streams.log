@@ -1,0 +1,26 @@
+[0.055s] Invoking command in '/home/ingibirka/messagelib/build/messagelib': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/iron /usr/bin/cmake --build /home/ingibirka/messagelib/build/messagelib -- -j4 -l4
+[0.213s] [ 60%] Built target messagelib
+[0.223s] [35m[1mConsolidate compiler generated dependencies of target test_app[0m
+[0.234s] [ 80%] [32mBuilding CXX object CMakeFiles/test_app.dir/src/main.cpp.o[0m
+[0.631s] [100%] [32m[1mLinking CXX executable test_app[0m
+[0.699s] [100%] Built target test_app
+[0.708s] Invoked command in '/home/ingibirka/messagelib/build/messagelib' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/iron /usr/bin/cmake --build /home/ingibirka/messagelib/build/messagelib -- -j4 -l4
+[0.715s] Invoking command in '/home/ingibirka/messagelib/build/messagelib': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/iron /usr/bin/cmake --install /home/ingibirka/messagelib/build/messagelib
+[0.720s] -- Install configuration: ""
+[0.722s] -- Installing: /home/ingibirka/messagelib/install/messagelib/lib/messagelib/test_app
+[0.723s] -- Up-to-date: /home/ingibirka/messagelib/install/messagelib/share/ament_index/resource_index/package_run_dependencies/messagelib
+[0.723s] -- Up-to-date: /home/ingibirka/messagelib/install/messagelib/share/ament_index/resource_index/parent_prefix_path/messagelib
+[0.723s] -- Up-to-date: /home/ingibirka/messagelib/install/messagelib/share/messagelib/environment/ament_prefix_path.sh
+[0.724s] -- Up-to-date: /home/ingibirka/messagelib/install/messagelib/share/messagelib/environment/ament_prefix_path.dsv
+[0.724s] -- Up-to-date: /home/ingibirka/messagelib/install/messagelib/share/messagelib/environment/path.sh
+[0.724s] -- Up-to-date: /home/ingibirka/messagelib/install/messagelib/share/messagelib/environment/path.dsv
+[0.724s] -- Up-to-date: /home/ingibirka/messagelib/install/messagelib/share/messagelib/local_setup.bash
+[0.724s] -- Up-to-date: /home/ingibirka/messagelib/install/messagelib/share/messagelib/local_setup.sh
+[0.724s] -- Up-to-date: /home/ingibirka/messagelib/install/messagelib/share/messagelib/local_setup.zsh
+[0.724s] -- Up-to-date: /home/ingibirka/messagelib/install/messagelib/share/messagelib/local_setup.dsv
+[0.724s] -- Installing: /home/ingibirka/messagelib/install/messagelib/share/messagelib/package.dsv
+[0.724s] -- Up-to-date: /home/ingibirka/messagelib/install/messagelib/share/ament_index/resource_index/packages/messagelib
+[0.724s] -- Up-to-date: /home/ingibirka/messagelib/install/messagelib/share/messagelib/cmake/messagelibConfig.cmake
+[0.725s] -- Up-to-date: /home/ingibirka/messagelib/install/messagelib/share/messagelib/cmake/messagelibConfig-version.cmake
+[0.725s] -- Up-to-date: /home/ingibirka/messagelib/install/messagelib/share/messagelib/package.xml
+[0.726s] Invoked command in '/home/ingibirka/messagelib/build/messagelib' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/iron /usr/bin/cmake --install /home/ingibirka/messagelib/build/messagelib

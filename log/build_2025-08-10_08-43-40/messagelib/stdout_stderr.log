@@ -1,0 +1,8 @@
+[35m[1mConsolidate compiler generated dependencies of target messagelib[0m
+[ 20%] [32mBuilding CXX object CMakeFiles/messagelib.dir/src/ImuMsg.cpp.o[0m
+[01m[K/home/ingibirka/messagelib/src/messagelib/src/ImuMsg.cpp:7:23:[m[K [01;31m[Kerror: [m[Kduplicate initialization of ‘[01m[KImuMsg::type[m[K’
+    7 | const uint8_t ImuMsg::[01;31m[Ktype[m[K = 0x01;
+      |                       [01;31m[K^~~~[m[K
+gmake[2]: *** [CMakeFiles/messagelib.dir/build.make:76: CMakeFiles/messagelib.dir/src/ImuMsg.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/messagelib.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

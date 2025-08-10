@@ -1,0 +1,14 @@
+[0.018s] Invoking command in '/home/ingibirka/messagelib/build/messagelib': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/iron /usr/bin/cmake --build /home/ingibirka/messagelib/build/messagelib -- -j4 -l4
+[0.081s] [35m[1mConsolidate compiler generated dependencies of target messagelib[0m
+[0.093s] [ 20%] [32mBuilding CXX object CMakeFiles/messagelib.dir/src/ImuMsg.cpp.o[0m
+[0.414s] [ 40%] [32m[1mLinking CXX static library libmessagelib.a[0m
+[0.438s] [ 60%] Built target messagelib
+[0.454s] [ 80%] [32m[1mLinking CXX executable test_app[0m
+[0.504s] /usr/bin/ld: libmessagelib.a(ImuMsg.cpp.o): in function `ImuMsg::pack(std::vector<unsigned char, std::allocator<unsigned char> >&)':
+[0.504s] ImuMsg.cpp:(.text+0x40): undefined reference to `ImuMsg::type'
+[0.504s] /usr/bin/ld: ImuMsg.cpp:(.text+0x44): undefined reference to `ImuMsg::type'
+[0.507s] collect2: error: ld returned 1 exit status
+[0.509s] gmake[2]: *** [CMakeFiles/test_app.dir/build.make:98: test_app] Error 1
+[0.509s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/test_app.dir/all] Error 2
+[0.509s] gmake: *** [Makefile:146: all] Error 2
+[0.511s] Invoked command in '/home/ingibirka/messagelib/build/messagelib' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/iron /usr/bin/cmake --build /home/ingibirka/messagelib/build/messagelib -- -j4 -l4

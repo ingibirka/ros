@@ -1,0 +1,8 @@
+/usr/bin/ld: libmessagelib.a(ImuMsg.cpp.o): in function `ImuMsg::pack(std::vector<unsigned char, std::allocator<unsigned char> >&)':
+ImuMsg.cpp:(.text+0x134): undefined reference to `checksum(unsigned char*, unsigned long)'
+/usr/bin/ld: libmessagelib.a(ImuMsg.cpp.o): in function `ImuMsg::parse(std::vector<unsigned char, std::allocator<unsigned char> >&)':
+ImuMsg.cpp:(.text+0x27c): undefined reference to `checksum(unsigned char*, unsigned long)'
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/test_app.dir/build.make:98: test_app] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/test_app.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

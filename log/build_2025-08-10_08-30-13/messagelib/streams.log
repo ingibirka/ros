@@ -1,0 +1,17 @@
+[0.011s] Invoking command in '/home/ingibirka/messagelib/build/messagelib': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/iron /usr/bin/cmake --build /home/ingibirka/messagelib/build/messagelib -- -j4 -l4
+[0.122s] [35m[1mConsolidate compiler generated dependencies of target messagelib[0m
+[0.163s] [ 20%] [32mBuilding CXX object CMakeFiles/messagelib.dir/src/utils.cpp.o[0m
+[0.724s] [ 40%] [32m[1mLinking CXX static library libmessagelib.a[0m
+[0.751s] [ 60%] Built target messagelib
+[0.758s] [35m[1mConsolidate compiler generated dependencies of target test_app[0m
+[0.765s] [ 80%] [32mBuilding CXX object CMakeFiles/test_app.dir/src/main.cpp.o[0m
+[1.120s] [100%] [32m[1mLinking CXX executable test_app[0m
+[1.174s] /usr/bin/ld: libmessagelib.a(ImuMsg.cpp.o): in function `ImuMsg::pack(std::vector<unsigned char, std::allocator<unsigned char> >&)':
+[1.174s] ImuMsg.cpp:(.text+0x134): undefined reference to `checksum(unsigned char*, unsigned long)'
+[1.174s] /usr/bin/ld: libmessagelib.a(ImuMsg.cpp.o): in function `ImuMsg::parse(std::vector<unsigned char, std::allocator<unsigned char> >&)':
+[1.174s] ImuMsg.cpp:(.text+0x27c): undefined reference to `checksum(unsigned char*, unsigned long)'
+[1.177s] collect2: error: ld returned 1 exit status
+[1.178s] gmake[2]: *** [CMakeFiles/test_app.dir/build.make:98: test_app] Error 1
+[1.179s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/test_app.dir/all] Error 2
+[1.179s] gmake: *** [Makefile:146: all] Error 2
+[1.181s] Invoked command in '/home/ingibirka/messagelib/build/messagelib' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/iron /usr/bin/cmake --build /home/ingibirka/messagelib/build/messagelib -- -j4 -l4

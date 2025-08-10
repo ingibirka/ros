@@ -1,0 +1,8 @@
+source;share/messagelib/hook/cmake_prefix_path.ps1
+source;share/messagelib/hook/cmake_prefix_path.dsv
+source;share/messagelib/hook/cmake_prefix_path.sh
+source;share/messagelib/local_setup.bash
+source;share/messagelib/local_setup.dsv
+source;share/messagelib/local_setup.ps1
+source;share/messagelib/local_setup.sh
+source;share/messagelib/local_setup.zsh

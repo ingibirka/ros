@@ -1,0 +1,19 @@
+[0.015s] Invoking command in '/home/ingibirka/messagelib/build/messagelib': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/iron /usr/bin/cmake --build /home/ingibirka/messagelib/build/messagelib -- -j4 -l4
+[0.072s] -- Found ament_cmake: 2.0.7 (/opt/ros/iron/share/ament_cmake/cmake)
+[0.231s] [31mCMake Error at CMakeLists.txt:22 (target_include_directories):
+[0.231s]   Cannot specify include directories for target "test_app" which is not built
+[0.231s]   by this project.
+[0.231s] 
+[0.231s] [0m
+[0.231s] -- Found ament_lint_auto: 0.14.4 (/opt/ros/iron/share/ament_lint_auto/cmake)
+[0.290s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.291s] -- Configured cppcheck include dirs: /home/ingibirka/messagelib/src/messagelib/include/messagelib
+[0.291s] -- Configured cppcheck exclude dirs and/or files: 
+[0.291s] -- Added test 'lint_cmake' to check CMake code style
+[0.292s] -- Added test 'uncrustify' to check C / C++ code style
+[0.292s] -- Configured uncrustify additional arguments: 
+[0.292s] -- Added test 'xmllint' to check XML markup files
+[0.293s] -- Configuring incomplete, errors occurred!
+[0.293s] See also "/home/ingibirka/messagelib/build/messagelib/CMakeFiles/CMakeOutput.log".
+[0.297s] gmake: *** [Makefile:338: cmake_check_build_system] Error 1
+[0.299s] Invoked command in '/home/ingibirka/messagelib/build/messagelib' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/iron /usr/bin/cmake --build /home/ingibirka/messagelib/build/messagelib -- -j4 -l4

@@ -1,0 +1,2 @@
+Invoking command in '/home/ingibirka/messagelib/src/build/messagelib': CMAKE_PREFIX_PATH=/opt/ros/iron /usr/bin/cmake --build /home/ingibirka/messagelib/src/build/messagelib -- -j4 -l4
+Invoked command in '/home/ingibirka/messagelib/src/build/messagelib' returned '2': CMAKE_PREFIX_PATH=/opt/ros/iron /usr/bin/cmake --build /home/ingibirka/messagelib/src/build/messagelib -- -j4 -l4

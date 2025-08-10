@@ -1,0 +1,2 @@
+/usr/bin/ar qc libmessagelib.a CMakeFiles/messagelib.dir/src/ImuMsg.cpp.o CMakeFiles/messagelib.dir/src/utils.cpp.o CMakeFiles/messagelib.dir/src/main.cpp.o
+/usr/bin/ranlib libmessagelib.a
